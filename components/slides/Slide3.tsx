@@ -23,12 +23,12 @@ const stagger = {
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } },
 };
 
 const scaleIn = {
   hidden: { opacity: 0, scale: 0 },
-  show: { opacity: 1, scale: 1, transition: { duration: 0.8, ease: "easeOut" } },
+  show: { opacity: 1, scale: 1, transition: { duration: 0.8, ease: "easeOut" as const } },
 };
 
 const expandOut = {
@@ -37,7 +37,7 @@ const expandOut = {
     opacity: 1,
     scale: 1,
     pathLength: 1,
-    transition: { duration: 1, ease: "easeOut", delay: 0.5 },
+    transition: { duration: 1, ease: "easeOut" as const, delay: 0.5 },
   },
 };
 

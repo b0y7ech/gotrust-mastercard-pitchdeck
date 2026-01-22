@@ -25,7 +25,7 @@ const stagger = {
 
 const fadeIn = {
   hidden: { opacity: 0, y: 20 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
+  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } },
 };
 
 const springIn = {
@@ -34,18 +34,18 @@ const springIn = {
     opacity: 1,
     scale: 1,
     y: 0,
-    transition: { type: "spring", stiffness: 200, damping: 20 },
+    transition: { type: "spring" as const, stiffness: 200, damping: 20 },
   },
 };
 
 const mergeLeft = {
   hidden: { opacity: 0, x: -60 },
-  show: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" } },
+  show: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" as const } },
 };
 
 const mergeRight = {
   hidden: { opacity: 0, x: 60 },
-  show: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" } },
+  show: { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" as const } },
 };
 
 const partnershipPillars = [
