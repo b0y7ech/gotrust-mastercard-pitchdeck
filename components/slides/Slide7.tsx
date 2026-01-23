@@ -97,16 +97,16 @@ export default function Slide7() {
       >
         <motion.div variants={fadeIn} className="flex items-center gap-4 mb-4">
           <Users size={18} className="text-[#F79E1B]" />
-          <span className="text-[10px] font-black text-[#F79E1B] tracking-[0.4em] uppercase">
+          <span className="text-xs font-black text-[#F79E1B] tracking-[0.4em] uppercase">
             Social Impact Strategy
           </span>
         </motion.div>
 
-        <motion.h2 variants={fadeIn} className="text-5xl font-black text-white mb-3 tracking-tighter uppercase">
+        <motion.h2 variants={fadeIn} className="text-6xl font-black text-white mb-3 tracking-tighter uppercase">
           Financial Inclusion
         </motion.h2>
 
-        <motion.p variants={fadeIn} className="text-lg text-slate-400 font-light max-w-3xl">
+        <motion.p variants={fadeIn} className="text-xl text-slate-300 font-light max-w-3xl">
           Empowering the Unbanked via Public Services — Turning Essential Daily Services into Gateways for Digital Finance
         </motion.p>
       </motion.div>
@@ -144,20 +144,20 @@ export default function Slide7() {
                     <pillar.icon size={22} style={{ color: pillar.color }} />
                   </div>
                   <div className="text-right">
-                    <p className="text-lg font-black" style={{ color: pillar.color }}>
+                    <p className="text-xl font-black" style={{ color: pillar.color }}>
                       {pillar.stat}
                     </p>
-                    <p className="text-[8px] text-slate-500 uppercase tracking-wider">
+                    <p className="text-[10px] text-slate-400 uppercase tracking-wider">
                       {pillar.statLabel}
                     </p>
                   </div>
                 </div>
 
-                <h4 className="text-sm font-black text-white uppercase tracking-tight mb-1">
+                <h4 className="text-base font-black text-white uppercase tracking-tight mb-1">
                   {pillar.title}
                 </h4>
-                <p className="text-[10px] text-slate-500 mb-2">{pillar.subtitle}</p>
-                <p className="text-xs text-slate-400 leading-relaxed">{pillar.desc}</p>
+                <p className="text-sm text-slate-400 mb-2">{pillar.subtitle}</p>
+                <p className="text-lg text-slate-300 leading-relaxed">{pillar.desc}</p>
               </div>
 
               {/* Arrow to center */}
@@ -209,7 +209,7 @@ export default function Slide7() {
               <div className="w-4/5 p-3 bg-gradient-to-r from-[#0055aa]/10 to-[#0055aa]/5 border border-[#0055aa]/30 rounded-xl">
                 <div className="flex items-center justify-center gap-2">
                   <Wallet size={16} className="text-[#0055aa]" />
-                  <span className="text-xs font-bold text-white">Digital Identity</span>
+                  <span className="text-sm font-bold text-white">Digital Identity</span>
                 </div>
               </div>
 
@@ -238,7 +238,7 @@ export default function Slide7() {
                     <div className="absolute left-0 w-4 h-4 rounded-full bg-[#EB001B]" />
                     <div className="absolute right-0 w-4 h-4 rounded-full bg-[#F79E1B] opacity-90" />
                   </div>
-                  <span className="text-xs font-black text-white uppercase">Digital Citizen</span>
+                  <span className="text-sm font-black text-white uppercase">Digital Citizen</span>
                 </div>
               </motion.div>
             </div>
@@ -250,7 +250,7 @@ export default function Slide7() {
             className="p-5 bg-white/[0.02] border border-white/10 rounded-2xl"
           >
             <div className="flex items-center justify-between mb-4">
-              <p className="text-[10px] font-black text-slate-500 uppercase tracking-[0.2em]">
+              <p className="text-xs font-black text-slate-400 uppercase tracking-[0.2em]">
                 User Growth Projection
               </p>
               <TrendingUp size={14} className="text-green-500" />
@@ -275,13 +275,13 @@ export default function Slide7() {
                     style={{ height: "100%" }}
                   />
                   <p
-                    className={`text-xs font-black mt-2 ${
-                      data.highlight ? "text-[#FF5F00]" : "text-white/60"
+                    className={`text-sm font-black mt-2 ${
+                      data.highlight ? "text-[#FF5F00]" : "text-white/70"
                     }`}
                   >
                     {data.users}
                   </p>
-                  <p className="text-[8px] text-slate-600">{data.year}</p>
+                  <p className="text-[10px] text-slate-400">{data.year}</p>
                 </motion.div>
               ))}
             </div>
@@ -304,10 +304,10 @@ export default function Slide7() {
                 <Sparkles size={24} className="text-[#F79E1B]" />
               </div>
               <div>
-                <p className="text-base font-black text-white italic">
+                <p className="text-lg font-black text-white italic">
                   "Converting social welfare into digital empowerment"
                 </p>
-                <p className="text-xs text-slate-500 mt-1">
+                <p className="text-sm text-slate-300 mt-1">
                   Bringing the next{" "}
                   <span className="text-[#FF5F00] font-bold">50 million</span> Vietnamese citizens into the MasterCard ecosystem.
                 </p>
@@ -316,16 +316,16 @@ export default function Slide7() {
 
             <div className="flex items-center gap-6 pl-6 border-l border-white/10">
               <div className="text-center">
-                <p className="text-[10px] text-slate-500 uppercase tracking-widest mb-1">
+                <p className="text-xs text-slate-400 uppercase tracking-widest mb-1">
                   Strategic Value
                 </p>
-                <p className="text-xs font-black text-[#0055aa]">
+                <p className="text-sm font-black text-[#0055aa]">
                   Mass Acquisition
                 </p>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-[#EB001B]/10 to-[#FF5F00]/10 border border-[#FF5F00]/30 rounded-full">
                 <CreditCard size={14} className="text-[#FF5F00]" />
-                <span className="text-[10px] font-black text-white uppercase tracking-wider">
+                <span className="text-xs font-black text-white uppercase tracking-wider">
                   Underbanked → Digital
                 </span>
               </div>

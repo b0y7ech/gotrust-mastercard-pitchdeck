@@ -118,22 +118,22 @@ export default function Slide9() {
         <motion.div variants={fadeIn} className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-4">
             <Award size={18} className="text-[#F79E1B]" />
-            <span className="text-[10px] font-black text-[#F79E1B] tracking-[0.4em] uppercase">
+            <span className="text-xs font-black text-[#F79E1B] tracking-[0.4em] uppercase">
               Proven Track Record
             </span>
           </div>
           <div className="px-4 py-1.5 bg-green-500/10 border border-green-500/20 rounded-full">
-            <span className="text-green-500 text-[10px] font-black uppercase tracking-[0.2em]">
+            <span className="text-green-500 text-xs font-black uppercase tracking-[0.2em]">
               Government Compliance ✓
             </span>
           </div>
         </motion.div>
 
-        <motion.h2 variants={fadeIn} className="text-5xl font-black text-white mb-3 tracking-tighter uppercase">
+        <motion.h2 variants={fadeIn} className="text-6xl font-black text-white mb-3 tracking-tighter uppercase">
           Execution Excellence
         </motion.h2>
 
-        <motion.p variants={fadeIn} className="text-lg text-slate-400 font-light max-w-3xl">
+        <motion.p variants={fadeIn} className="text-xl text-slate-300 font-light max-w-3xl">
           Proven Traction & Government Alignment — Delivering National-Scale Infrastructure Projects Across Vietnam
         </motion.p>
       </motion.div>
@@ -177,11 +177,11 @@ export default function Slide9() {
                   <CheckCircle2 size={14} className="text-green-500" />
                 </div>
 
-                <h4 className="text-sm font-black text-white uppercase tracking-tight mb-0.5">
+                <h4 className="text-base font-black text-white uppercase tracking-tight mb-0.5">
                   {pillar.title}
                 </h4>
-                <p className="text-[9px] text-slate-500 mb-2">{pillar.subtitle}</p>
-                <p className="text-[10px] text-slate-400 leading-relaxed mb-3">
+                <p className="text-sm text-slate-400 mb-2">{pillar.subtitle}</p>
+                <p className="text-lg text-slate-300 leading-relaxed mb-3">
                   {pillar.desc}
                 </p>
 
@@ -189,10 +189,10 @@ export default function Slide9() {
                 <div className="flex gap-3">
                   {pillar.stats.map((stat) => (
                     <div key={stat.label} className="flex-1">
-                      <p className="text-[8px] text-slate-600 uppercase tracking-wider">
+                      <p className="text-[10px] text-slate-400 uppercase tracking-wider">
                         {stat.label}
                       </p>
-                      <p className="text-xs font-black" style={{ color: pillar.color }}>
+                      <p className="text-sm font-black" style={{ color: pillar.color }}>
                         {stat.value}
                       </p>
                     </div>
@@ -225,9 +225,9 @@ export default function Slide9() {
                 >
                   <partner.icon
                     size={20}
-                    className="text-slate-600 group-hover:text-white/60 transition-colors mb-2"
+                    className="text-slate-500 group-hover:text-white/70 transition-colors mb-2"
                   />
-                  <p className="text-[9px] text-slate-500 group-hover:text-white/60 transition-colors leading-tight">
+                  <p className="text-xs text-slate-400 group-hover:text-white/70 transition-colors leading-tight">
                     {partner.name}
                   </p>
                 </div>
@@ -235,7 +235,7 @@ export default function Slide9() {
             </div>
 
             <div className="mt-4 pt-4 border-t border-white/5 text-center">
-              <p className="text-[9px] uppercase font-black tracking-[0.4em] text-slate-600">
+              <p className="text-xs uppercase font-black tracking-[0.4em] text-slate-400">
                 Trust & Reputation Built Over Years
               </p>
             </div>
@@ -251,10 +251,10 @@ export default function Slide9() {
                 <Users size={24} className="text-[#F79E1B]" />
               </div>
               <div className="flex-1">
-                <p className="text-sm font-black text-white mb-1">
+                <p className="text-base font-black text-white mb-1">
                   Trusted by Government Leaders
                 </p>
-                <p className="text-[10px] text-slate-500 leading-relaxed">
+                <p className="text-sm text-slate-300 leading-relaxed">
                   Ministry of Public Security and major municipal authorities rely on GoTRUST
                   for national digital transformation initiatives.
                 </p>
@@ -272,11 +272,11 @@ export default function Slide9() {
                 <span className="text-white font-black text-lg">TB</span>
               </div>
               <div className="flex-1">
-                <p className="text-sm font-black text-white">Trần Ngọc Bách</p>
-                <p className="text-[10px] text-[#F79E1B] font-bold uppercase tracking-wider">
+                <p className="text-base font-black text-white">Trần Ngọc Bách</p>
+                <p className="text-xs text-[#F79E1B] font-bold uppercase tracking-wider">
                   Chief Executive Officer
                 </p>
-                <p className="text-[10px] text-slate-500 mt-1">
+                <p className="text-sm text-slate-300 mt-1">
                   GovTech & HealthTech expert with proven track record scaling technology solutions in Vietnam.
                 </p>
               </div>
@@ -300,10 +300,10 @@ export default function Slide9() {
                 <CheckCircle2 size={22} className="text-green-500" />
               </div>
               <div>
-                <p className="text-base font-black text-white italic">
+                <p className="text-lg font-black text-white italic">
                   "Proven Capability to Deploy Global Standards at National Scale"
                 </p>
-                <p className="text-xs text-slate-500 mt-1">
+                <p className="text-sm text-slate-300 mt-1">
                   We don't just envision the future — we build the infrastructure that powers it.
                 </p>
               </div>
@@ -311,13 +311,13 @@ export default function Slide9() {
 
             <div className="flex items-center gap-4">
               <div className="text-right">
-                <p className="text-[10px] text-slate-500 uppercase tracking-widest">Live Projects</p>
-                <p className="text-lg font-black text-green-500">10+</p>
+                <p className="text-xs text-slate-400 uppercase tracking-widest">Live Projects</p>
+                <p className="text-xl font-black text-green-500">10+</p>
               </div>
               <div className="w-px h-10 bg-white/10" />
               <div className="text-right">
-                <p className="text-[10px] text-slate-500 uppercase tracking-widest">Gov Partners</p>
-                <p className="text-lg font-black text-[#0055aa]">6+</p>
+                <p className="text-xs text-slate-400 uppercase tracking-widest">Gov Partners</p>
+                <p className="text-xl font-black text-[#0055aa]">6+</p>
               </div>
             </div>
           </div>

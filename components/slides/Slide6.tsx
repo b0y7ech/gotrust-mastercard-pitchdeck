@@ -126,17 +126,17 @@ export default function Slide6() {
         <motion.div variants={fadeInRight} className="flex items-center gap-4 mb-4">
           <div className="flex items-center gap-3">
             <Cpu size={18} className="text-cyan-400" />
-            <span className="text-[10px] font-black text-cyan-400 tracking-[0.4em] uppercase">
+            <span className="text-xs font-black text-cyan-400 tracking-[0.4em] uppercase">
               Security Architecture
             </span>
           </div>
         </motion.div>
 
-        <motion.h2 variants={fadeInRight} className="text-5xl font-black text-white mb-3 tracking-tighter uppercase">
+        <motion.h2 variants={fadeInRight} className="text-6xl font-black text-white mb-3 tracking-tighter uppercase">
           Technology Core
         </motion.h2>
 
-        <motion.p variants={fadeInRight} className="text-lg text-slate-400 font-light max-w-2xl">
+        <motion.p variants={fadeInRight} className="text-xl text-slate-300 font-light max-w-2xl">
           VNeID Integration & Biometric Trust — Establishing Ironclad Trust through Government-Verified Identity
         </motion.p>
       </motion.div>
@@ -192,10 +192,10 @@ export default function Slide6() {
                         <layer.icon size={22} className="text-white" />
                       </div>
                       <div className="flex-1">
-                        <h4 className="text-sm font-black text-white uppercase tracking-tight">
+                        <h4 className="text-xl font-black text-white uppercase tracking-tight">
                           {layer.label}
                         </h4>
-                        <p className="text-[10px] text-white/60">{layer.sublabel}</p>
+                        <p className="text-base text-white/70">{layer.sublabel}</p>
                       </div>
                       {idx === 0 && (
                         <div className="flex items-center gap-1">
@@ -230,7 +230,7 @@ export default function Slide6() {
               >
                 <Zap size={20} className="text-cyan-400" />
               </motion.div>
-              <span className="text-[8px] text-cyan-400/60 uppercase tracking-widest [writing-mode:vertical-lr] rotate-180">
+              <span className="text-[10px] text-cyan-400/80 uppercase tracking-widest [writing-mode:vertical-lr] rotate-180">
                 Data Flow
               </span>
             </motion.div>
@@ -243,7 +243,7 @@ export default function Slide6() {
           >
             <div className="inline-flex items-center gap-3 px-6 py-3 bg-white/[0.03] border border-white/10 rounded-full">
               <Lock size={14} className="text-[#F79E1B]" />
-              <span className="text-[10px] font-black text-white/60 uppercase tracking-[0.3em]">
+              <span className="text-xs font-black text-white/70 uppercase tracking-[0.3em]">
                 Zero-Fraud Architecture
               </span>
             </div>
@@ -265,10 +265,10 @@ export default function Slide6() {
                 <bullet.icon size={22} style={{ color: bullet.color }} />
               </div>
               <div>
-                <h4 className="text-base font-black text-white uppercase tracking-tight italic mb-2">
+                <h4 className="text-lg font-black text-white uppercase tracking-tight italic mb-2">
                   {bullet.title}
                 </h4>
-                <p className="text-xs text-slate-500 leading-relaxed">{bullet.desc}</p>
+                <p className="text-lg text-slate-300 leading-relaxed">{bullet.desc}</p>
               </div>
             </motion.div>
           ))}
@@ -290,23 +290,23 @@ export default function Slide6() {
                 <ShieldCheck size={24} className="text-cyan-400" />
               </div>
               <div>
-                <p className="text-lg font-black text-white italic">
+                <p className="text-xl font-black text-white italic">
                   "Bridging National Security with Global Financial Standards"
                 </p>
-                <p className="text-xs text-slate-500 mt-1">
+                <p className="text-sm text-slate-300 mt-1">
                   Creating a zero-fraud payment environment for 100 million Vietnamese citizens.
                 </p>
               </div>
             </div>
             <div className="flex items-center gap-4">
               <div className="text-right">
-                <p className="text-[10px] text-slate-500 uppercase tracking-widest">Compliance</p>
-                <p className="text-sm font-black text-[#F79E1B]">PCI-DSS Certified</p>
+                <p className="text-xs text-slate-400 uppercase tracking-widest">Compliance</p>
+                <p className="text-base font-black text-[#F79E1B]">PCI-DSS Certified</p>
               </div>
               <div className="w-px h-10 bg-white/10" />
               <div className="text-right">
-                <p className="text-[10px] text-slate-500 uppercase tracking-widest">Integration</p>
-                <p className="text-sm font-black text-cyan-400">VNeID Native</p>
+                <p className="text-xs text-slate-400 uppercase tracking-widest">Integration</p>
+                <p className="text-base font-black text-cyan-400">VNeID Native</p>
               </div>
             </div>
           </div>

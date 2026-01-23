@@ -94,16 +94,16 @@ export default function Slide8() {
       >
         <motion.div variants={fadeIn} className="flex items-center gap-4 mb-4">
           <Handshake size={18} className="text-[#FF5F00]" />
-          <span className="text-[10px] font-black text-[#FF5F00] tracking-[0.4em] uppercase">
+          <span className="text-xs font-black text-[#FF5F00] tracking-[0.4em] uppercase">
             Partnership Framework
           </span>
         </motion.div>
 
-        <motion.h2 variants={fadeIn} className="text-5xl font-black text-white mb-3 tracking-tighter uppercase italic">
+        <motion.h2 variants={fadeIn} className="text-6xl font-black text-white mb-3 tracking-tighter uppercase italic">
           Strategic Synergy
         </motion.h2>
 
-        <motion.p variants={fadeIn} className="text-lg text-slate-400 font-light max-w-3xl">
+        <motion.p variants={fadeIn} className="text-xl text-slate-300 font-light max-w-3xl">
           GoTRUST x MasterCard Partnership Models — Architecting a Mutually Beneficial Ecosystem for Scale and Innovation
         </motion.p>
       </motion.div>
@@ -131,17 +131,17 @@ export default function Slide8() {
               <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#0055aa] to-[#003366] flex items-center justify-center mb-3 shadow-lg">
                 <span className="text-white font-black text-xl">G</span>
               </div>
-              <span className="text-sm font-black text-[#0055aa] uppercase tracking-tight mb-3">
+              <span className="text-base font-black text-[#0055aa] uppercase tracking-tight mb-3">
                 GoTRUST
               </span>
               <div className="space-y-1.5 text-center">
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <Building2 size={12} /> Local Infrastructure
                 </div>
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <ShieldCheck size={12} /> VNeID Identity
                 </div>
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <Database size={12} /> Gov Alignment
                 </div>
               </div>
@@ -162,17 +162,17 @@ export default function Slide8() {
                 <div className="absolute left-0 w-10 h-10 rounded-full bg-[#EB001B]" />
                 <div className="absolute right-0 w-10 h-10 rounded-full bg-[#F79E1B] opacity-90" />
               </div>
-              <span className="text-sm font-black text-white uppercase tracking-tight mb-3">
+              <span className="text-base font-black text-white uppercase tracking-tight mb-3">
                 MasterCard
               </span>
               <div className="space-y-1.5 text-center">
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <Globe size={12} /> Global Rails
                 </div>
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <CreditCard size={12} /> Payment Standards
                 </div>
-                <div className="flex items-center gap-2 text-[10px] text-white/60">
+                <div className="flex items-center gap-2 text-xs text-white/70">
                   <Wallet size={12} /> Financial Products
                 </div>
               </div>
@@ -199,10 +199,10 @@ export default function Slide8() {
               className="w-36 h-36 rounded-full bg-gradient-to-br from-[#0055aa]/30 via-black to-[#FF5F00]/30 border-2 border-white/20 backdrop-blur-xl flex flex-col items-center justify-center"
             >
               <Zap size={24} className="text-[#F79E1B] mb-2" />
-              <span className="text-[10px] font-black text-white uppercase tracking-widest mb-2">
+              <span className="text-xs font-black text-white uppercase tracking-widest mb-2">
                 Value Zone
               </span>
-              <div className="flex gap-3 text-[9px] text-white/70">
+              <div className="flex gap-3 text-xs text-white/80">
                 <span>Revenue</span>
                 <span>•</span>
                 <span>Scale</span>
@@ -234,14 +234,14 @@ export default function Slide8() {
           variants={fadeIn}
           className="mb-6 text-center"
         >
-          <p className="text-3xl font-black text-white italic tracking-tight">
-            "1 + 1 {">"}
+          <p className="text-4xl font-black text-white italic tracking-tight">
+            "1 + 1 {">"}  
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0055aa] via-white to-[#FF5F00]">
               {" "}2
             </span>
             "
           </p>
-          <p className="text-xs text-slate-500 mt-1">
+          <p className="text-sm text-slate-300 mt-1">
             Local Infrastructure × Global Standards = Exponential Value
           </p>
         </motion.div>
@@ -280,10 +280,10 @@ export default function Slide8() {
                   <pillar.icon size={20} style={{ color: pillar.color }} />
                 </div>
 
-                <h4 className="text-sm font-black text-white uppercase tracking-tight mb-2">
+                <h4 className="text-base font-black text-white uppercase tracking-tight mb-2">
                   {pillar.title}
                 </h4>
-                <p className="text-[10px] text-slate-500 leading-relaxed">
+                <p className="text-base text-slate-300 leading-relaxed">
                   {pillar.desc}
                 </p>
               </div>
@@ -313,12 +313,12 @@ export default function Slide8() {
               </div>
             </div>
             <div className="w-px h-8 bg-white/10 mx-2" />
-            <p className="text-sm font-black text-white uppercase tracking-wider">
+            <p className="text-base font-black text-white uppercase tracking-wider">
               Strategic Alignment for a Cashless Vietnam
             </p>
           </div>
 
-          <div className="flex items-center gap-6 text-[10px] font-black text-slate-500 uppercase tracking-[0.2em]">
+          <div className="flex items-center gap-6 text-xs font-black text-slate-400 uppercase tracking-[0.2em]">
             <span>Co-branded Ecosystem</span>
             <span className="text-white/20">•</span>
             <span>Payment Hub Network</span>

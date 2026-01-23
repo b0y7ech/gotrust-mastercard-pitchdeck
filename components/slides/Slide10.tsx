@@ -126,7 +126,7 @@ export default function Slide10() {
         {/* Top Badge */}
         <motion.div variants={floatUp} className="flex items-center gap-3 mb-6">
           <Sparkles size={16} className="text-[#F79E1B]" />
-          <span className="text-[10px] font-black text-[#F79E1B] tracking-[0.5em] uppercase">
+          <span className="text-xs font-black text-[#F79E1B] tracking-[0.5em] uppercase">
             Vision 2026 & Beyond
           </span>
           <Sparkles size={16} className="text-[#F79E1B]" />
@@ -135,7 +135,7 @@ export default function Slide10() {
         {/* Main Headline */}
         <motion.h2
           variants={scaleIn}
-          className="text-6xl font-black text-white mb-4 tracking-tight uppercase leading-tight"
+          className="text-7xl font-black text-white mb-4 tracking-tight uppercase leading-tight"
         >
           The Future:{" "}
           <span className="bg-gradient-to-r from-[#0055aa] via-[#FF5F00] to-[#F79E1B] bg-clip-text text-transparent">
@@ -147,7 +147,7 @@ export default function Slide10() {
 
         {/* Visionary Statement */}
         <motion.div variants={floatUp} className="max-w-3xl mb-10">
-          <p className="text-xl text-slate-300 font-light leading-relaxed">
+          <p className="text-2xl text-slate-200 font-light leading-relaxed">
             Empowering{" "}
             <span className="text-white font-bold">100 Million Citizens</span> with a
             Seamless, Secure, and Digital-First Experience
@@ -178,10 +178,10 @@ export default function Slide10() {
                 <pillar.icon size={22} style={{ color: pillar.color }} />
               </div>
 
-              <h4 className="text-sm font-black text-white uppercase tracking-wide mb-2">
+              <h4 className="text-base font-black text-white uppercase tracking-wide mb-2">
                 {pillar.title}
               </h4>
-              <p className="text-[11px] text-slate-500 leading-relaxed">
+              <p className="text-lg text-slate-300 leading-relaxed">
                 {pillar.desc}
               </p>
             </motion.div>
@@ -207,10 +207,10 @@ export default function Slide10() {
             <div className="relative z-10 flex items-center gap-4">
               <Handshake size={28} className="text-[#FF5F00]" />
               <div className="text-left">
-                <p className="text-lg font-black text-white">
+                <p className="text-xl font-black text-white">
                   Let's Partner to Pioneer the Next Generation of Payments
                 </p>
-                <p className="text-xs text-slate-400">
+                <p className="text-sm text-slate-300">
                   The future of payments in Vietnam is digital, biometric, and inclusive.
                 </p>
               </div>
@@ -225,8 +225,8 @@ export default function Slide10() {
             <span className="text-white font-black text-sm">TB</span>
           </div>
           <div className="text-left">
-            <p className="text-sm text-white font-bold">Presented by Trần Ngọc Bách</p>
-            <p className="text-[10px] text-slate-500">CEO, GoTRUST Corporation</p>
+            <p className="text-base text-white font-bold">Presented by Trần Ngọc Bách</p>
+            <p className="text-xs text-slate-400">CEO, GoTRUST Corporation</p>
           </div>
         </motion.div>
       </motion.div>
@@ -244,13 +244,7 @@ export default function Slide10() {
           <div className="flex items-center gap-8">
             {/* GoTRUST Logo */}
             <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl bg-[#0055aa] flex items-center justify-center">
-                <Compass size={22} className="text-white" />
-              </div>
-              <div>
-                <span className="text-xl font-black text-white tracking-tight">Go</span>
-                <span className="text-xl font-black text-[#0055aa] tracking-tight">TRUST</span>
-              </div>
+              <img src="/images/Logo.png" alt="GoTRUST" className="h-10" />
             </div>
 
             {/* Partnership Symbol */}
@@ -271,7 +265,7 @@ export default function Slide10() {
           </div>
 
           {/* Final Tagline */}
-          <p className="text-[10px] text-slate-600 uppercase tracking-[0.4em]">
+          <p className="text-xs text-slate-400 uppercase tracking-[0.4em]">
             Strategic Partnership 2026
           </p>
         </div>
