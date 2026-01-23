@@ -143,7 +143,7 @@ export default function Slide7() {
             <motion.div
               key={pillar.title}
               variants={pulseToCenter}
-              className="group relative p-5 bg-white/[0.02] border border-white/5 rounded-2xl hover:bg-white/[0.05] hover:border-white/15 transition-all duration-300 overflow-hidden h-[80%]"
+              className="group relative p-5 bg-white/[0.02] border border-white/5 rounded-2xl hover:bg-white/[0.05] hover:border-white/15 transition-all duration-300 overflow-hidden h-[168px] min-h-[168px]"
             >
               {/* Pulse effect on hover */}
               <motion.div
@@ -154,15 +154,15 @@ export default function Slide7() {
               />
 
               <div className="relative z-10">
-                <div className="flex items-start justify-between mb-4">
+                <div className="flex items-start justify-between mb-3">
                   <div
-                    className="w-12 h-12 rounded-xl flex items-center justify-center border border-white/10 bg-black group-hover:scale-110 transition-transform"
-                    style={{ boxShadow: `0 0 20px ${pillar.color}20` }}
+                    className="w-10 h-10 rounded-xl flex items-center justify-center border border-white/10 bg-black group-hover:scale-110 transition-transform"
+                    style={{ boxShadow: `0 0 16px ${pillar.color}20` }}
                   >
-                    <pillar.icon size={22} style={{ color: pillar.color }} />
+                    <pillar.icon size={18} style={{ color: pillar.color }} />
                   </div>
                   <div className="text-right">
-                    <p className="text-xl font-black" style={{ color: pillar.color }}>
+                    <p className="text-sm font-black" style={{ color: pillar.color }}>
                       {pillar.stat}
                     </p>
                     <p className="text-[10px] text-slate-400 uppercase tracking-wider">
@@ -171,11 +171,11 @@ export default function Slide7() {
                   </div>
                 </div>
 
-                <h4 className="text-base font-black text-white uppercase tracking-tight mb-1">
+                <h4 className="text-sm font-black text-white uppercase tracking-tight mb-0.5">
                   {pillar.title}
                 </h4>
-                <p className="text-sm text-slate-400 mb-2">{pillar.subtitle}</p>
-                <p className="text-lg text-slate-300 leading-relaxed">{pillar.desc}</p>
+                <p className="text-sm text-slate-400 mb-1">{pillar.subtitle}</p>
+                <p className="text-sm text-slate-300 leading-snug">{pillar.desc}</p>
               </div>
 
               {/* Arrow to center */}
