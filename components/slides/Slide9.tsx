@@ -54,11 +54,11 @@ const tractionPillars = [
   {
     icon: Train,
     title: "Smart Transit",
-    subtitle: "Metro & Aviation",
-    desc: "Biometric check-in systems deployed for HCMC Metro Line 1 and Vân Đồn International Airport.",
+    subtitle: "Urban & Residential",
+    desc: "Biometric check-in and digital payment systems deployed at public transit and residential buildings.",
     stats: [
-      { label: "HCMC Metro", value: "Live" },
-      { label: "Vân Đồn Airport", value: "Active" },
+      { label: "Sites", value: "Multi-city" },
+      { label: "Biometric", value: "Live" },
     ],
     color: "#FF5F00",
     accentColor: "from-[#FF5F00]/20 to-[#FF5F00]/5",
@@ -67,10 +67,10 @@ const tractionPillars = [
     icon: Stethoscope,
     title: "Healthcare & Social",
     subtitle: "National Health Systems",
-    desc: "V-BLOOD NETWORK for national blood management and MediPay ecosystem across 50+ major hospitals.",
+    desc: "V-BLOOD NETWORK for national blood management and MediPay ecosystem across 288+ major hospitals.",
     stats: [
-      { label: "Hospitals", value: "50+" },
-      { label: "Monthly TXN", value: "5.5M" },
+      { label: "Hospitals", value: "288+" },
+      { label: "Monthly TXN", value: "~$4M" },
     ],
     color: "#EB001B",
     accentColor: "from-[#EB001B]/20 to-[#EB001B]/5",
@@ -87,15 +87,54 @@ const tractionPillars = [
     color: "#F79E1B",
     accentColor: "from-[#F79E1B]/20 to-[#F79E1B]/5",
   },
+  {
+    icon: Building2,
+    title: "Education",
+    subtitle: "EduPay Platform",
+    desc: "Digital tuition, scholarship, and student finance for 200K+ students nationwide.",
+    stats: [
+      { label: "Students", value: "200K+" },
+      { label: "Coverage", value: "Nationwide" },
+    ],
+    color: "#0055aa",
+    accentColor: "from-[#0055aa]/20 to-[#0055aa]/5",
+  },
+  {
+    icon: Users,
+    title: "Public Services",
+    subtitle: "Social Welfare & Utilities",
+    desc: "Access to government services, social insurance, bill payments, and financial support for all citizens.",
+    stats: [
+      { label: "Coverage", value: "Nationwide" },
+      { label: "Social", value: "Welfare" },
+    ],
+    color: "#00b894",
+    accentColor: "from-[#00b894]/20 to-[#00b894]/5",
+  },
 ];
 
 const partners = [
-  { name: "Ministry of Public Security", icon: ShieldCheck },
-  { name: "Ministry of Health", icon: Stethoscope },
-  { name: "HCMC Metro", icon: Train },
-  { name: "Vân Đồn Airport", icon: Plane },
-  { name: "V-BLOOD Network", icon: Droplets },
-  { name: "HCMC Tourism Dept", icon: Map },
+  // Chính phủ số & An ninh dữ liệu
+  { name: "Ministry of Public Security", icon: ShieldCheck, logo: null },
+  { name: "Ministry of Health", icon: Stethoscope, logo: null },
+  { name: "Ministry of Information & Communications", icon: ShieldCheck, logo: null },
+  { name: "VNeID", icon: ShieldCheck, logo: null },
+  { name: "Gtel", icon: Award, logo: null },
+
+  // Tài chính & Thanh toán
+  { name: "HDBank", icon: Building2, logo: null },
+  { name: "Vikki Digital Bank", icon: Building2, logo: null },
+  { name: "TPBank", icon: Building2, logo: null },
+  { name: "Mastercard", icon: Award, logo: null },
+  { name: "Napas", icon: Award, logo: null },
+
+  // Y tế số
+  { name: "Medi Express", icon: Stethoscope, logo: null },
+  { name: "iHealth", icon: Stethoscope, logo: null },
+
+  // Công nghệ
+  { name: "Qualcomm", icon: Award, logo: null },
+  { name: "Leon Group", icon: Building2, logo: null },
 ];
 
 export default function Slide9() {
@@ -152,39 +191,35 @@ export default function Slide9() {
             <motion.div
               key={pillar.title}
               variants={buildUp}
-              className="group relative p-5 rounded-2xl border border-white/5 overflow-hidden hover:border-white/15 transition-all duration-300"
+              className="group relative p-4 rounded-xl border border-white/5 overflow-hidden hover:border-white/15 transition-all duration-300 min-h-[170px]"
               style={{
                 background: `linear-gradient(135deg, rgba(255,255,255,0.02) 0%, rgba(255,255,255,0.01) 100%)`,
               }}
             >
               {/* Gradient background */}
               <div className={`absolute inset-0 bg-gradient-to-br ${pillar.accentColor} opacity-50`} />
-              
               {/* Top accent line */}
               <div
                 className="absolute top-0 left-0 right-0 h-0.5"
                 style={{ background: `linear-gradient(to right, ${pillar.color}, transparent)` }}
               />
-
               <div className="relative z-10">
-                <div className="flex items-start justify-between mb-3">
+                <div className="flex items-start justify-between mb-2">
                   <div
-                    className="w-10 h-10 rounded-xl flex items-center justify-center border border-white/10 bg-black group-hover:scale-110 transition-transform"
-                    style={{ boxShadow: `0 0 20px ${pillar.color}20` }}
+                    className="w-9 h-9 rounded-lg flex items-center justify-center border border-white/10 bg-black group-hover:scale-110 transition-transform"
+                    style={{ boxShadow: `0 0 18px ${pillar.color}20` }}
                   >
-                    <pillar.icon size={18} style={{ color: pillar.color }} />
+                    <pillar.icon size={17} style={{ color: pillar.color }} />
                   </div>
-                  <CheckCircle2 size={14} className="text-green-500" />
+                  <CheckCircle2 size={13} className="text-green-500" />
                 </div>
-
-                <h4 className="text-base font-black text-white uppercase tracking-tight mb-0.5">
+                <h4 className="text-sm font-black text-white uppercase tracking-tight mb-0.5">
                   {pillar.title}
                 </h4>
-                <p className="text-sm text-slate-400 mb-2">{pillar.subtitle}</p>
-                <p className="text-lg text-slate-300 leading-relaxed mb-3">
+                <p className="text-xs text-slate-400 mb-1">{pillar.subtitle}</p>
+                <p className="text-base text-slate-300 leading-snug mb-2">
                   {pillar.desc}
                 </p>
-
                 {/* Stats */}
                 <div className="flex gap-3">
                   {pillar.stats.map((stat) => (
@@ -202,44 +237,114 @@ export default function Slide9() {
             </motion.div>
           ))}
         </div>
-
-        {/* Right: Partners & Leadership */}
+        {/* Right: Partners, Awards, Leadership */}
         <div className="flex flex-col gap-4">
-          {/* Partners Grid */}
-          <motion.div
-            variants={fadeIn}
-            className="p-5 bg-white/[0.02] border border-white/10 rounded-2xl flex-1"
-          >
-            <div className="flex items-center justify-between mb-4">
-              <p className="text-[10px] font-black text-slate-500 uppercase tracking-[0.3em]">
-                Strategic Partners
-              </p>
-              <Building2 size={14} className="text-slate-600" />
-            </div>
 
-            <div className="grid grid-cols-3 gap-3">
-              {partners.map((partner) => (
-                <div
-                  key={partner.name}
-                  className="p-3 bg-white/[0.02] border border-white/5 rounded-xl hover:bg-white/[0.05] hover:border-white/10 transition-all group cursor-pointer"
-                >
-                  <partner.icon
-                    size={20}
-                    className="text-slate-500 group-hover:text-white/70 transition-colors mb-2"
-                  />
-                  <p className="text-xs text-slate-400 group-hover:text-white/70 transition-colors leading-tight">
-                    {partner.name}
-                  </p>
+          {/* Awards Section */}
+          <div className="mt-4 pt-4 border-t border-white/5 text-center">
+            <p className="text-sm uppercase font-black tracking-[0.25em] text-slate-200 mb-1">
+              Trust & Reputation Built Over Years
+            </p>
+            <div className="flex flex-col items-center gap-1 mt-1">
+              <a
+                href="https://congan.com.vn/tin-chinh/trao-giai-cuoc-thi-quoc-te-du-lieu-voi-cuoc-song-data-for-life-2024_170621.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-green-400 font-extrabold text-lg drop-shadow-lg hover:underline"
+              >
+                Top 1 - Data for Life 2024 (Ministry of Public Security)
+              </a>
+              <a
+                href="https://www.qualcomm.com/company/locations/vietnam/vietnam-innovation-challenge/qvic-2024"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-yellow-400 font-extrabold text-lg drop-shadow-lg hover:underline"
+              >
+                Top 10 - Qualcomm Innovation 2024
+              </a>
+            </div>
+          </div>
+
+          {/* Partners Section */}
+          <div className="pt-2 pb-2 border-t border-white/5">
+            <p className="text-xs uppercase font-black tracking-[0.2em] text-slate-300 mb-2 text-center">
+              Strategic Partners
+            </p>
+            {/* Digital Government & Data Security */}
+            <p className="text-[11px] font-bold text-slate-400 mt-2 mb-1">Digital Government & Data Security</p>
+            <div className="grid grid-cols-2 gap-2 mb-2">
+              {partners.filter(p => [
+                "Ministry of Public Security",
+                "Ministry of Health",
+                "Ministry of Information & Communications",
+                "VNeID",
+                "Gtel"
+              ].includes(p.name)).map((partner) => (
+                <div key={partner.name} className="flex items-center gap-2 bg-white/[0.02] rounded-lg px-2 py-1 border border-white/10 min-h-[32px]">
+                  {partner.logo ? (
+                    <img src={partner.logo} alt={partner.name + ' logo'} className="w-6 h-6 object-contain rounded bg-white/80" />
+                  ) : partner.icon ? (
+                    <span className="text-lg">{typeof partner.icon === 'function' ? <partner.icon size={18} /> : null}</span>
+                  ) : null}
+                  <span className="text-xs text-slate-200 font-semibold truncate">{partner.name}</span>
                 </div>
               ))}
             </div>
-
-            <div className="mt-4 pt-4 border-t border-white/5 text-center">
-              <p className="text-xs uppercase font-black tracking-[0.4em] text-slate-400">
-                Trust & Reputation Built Over Years
-              </p>
+            {/* Tài chính & Thanh toán */}
+            <p className="text-[11px] font-bold text-slate-400 mt-2 mb-1">Finance & Payments</p>
+            <div className="grid grid-cols-2 gap-2 mb-2">
+              {partners.filter(p => [
+                "HDBank",
+                "Vikki Digital Bank",
+                "TPBank",
+                "Mastercard",
+                "Napas"
+              ].includes(p.name)).map((partner) => (
+                <div key={partner.name} className="flex items-center gap-2 bg-white/[0.02] rounded-lg px-2 py-1 border border-white/10 min-h-[32px]">
+                  {partner.logo ? (
+                    <img src={partner.logo} alt={partner.name + ' logo'} className="w-6 h-6 object-contain rounded bg-white/80" />
+                  ) : partner.icon ? (
+                    <span className="text-lg">{typeof partner.icon === 'function' ? <partner.icon size={18} /> : null}</span>
+                  ) : null}
+                  <span className="text-xs text-slate-200 font-semibold truncate">{partner.name}</span>
+                </div>
+              ))}
             </div>
-          </motion.div>
+            {/* Y tế số */}
+            <p className="text-[11px] font-bold text-slate-400 mt-2 mb-1">Digital Healthcare</p>
+            <div className="grid grid-cols-2 gap-2 mb-2">
+              {partners.filter(p => [
+                "Medi Express",
+                "iHealth"
+              ].includes(p.name)).map((partner) => (
+                <div key={partner.name} className="flex items-center gap-2 bg-white/[0.02] rounded-lg px-2 py-1 border border-white/10 min-h-[32px]">
+                  {partner.logo ? (
+                    <img src={partner.logo} alt={partner.name + ' logo'} className="w-6 h-6 object-contain rounded bg-white/80" />
+                  ) : partner.icon ? (
+                    <span className="text-lg">{typeof partner.icon === 'function' ? <partner.icon size={18} /> : null}</span>
+                  ) : null}
+                  <span className="text-xs text-slate-200 font-semibold truncate">{partner.name}</span>
+                </div>
+              ))}
+            </div>
+            {/* Công nghệ */}
+            <p className="text-[11px] font-bold text-slate-400 mt-2 mb-1">Technology</p>
+            <div className="grid grid-cols-2 gap-2">
+              {partners.filter(p => [
+                "Qualcomm",
+                "Leon Group"
+              ].includes(p.name)).map((partner) => (
+                <div key={partner.name} className="flex items-center gap-2 bg-white/[0.02] rounded-lg px-2 py-1 border border-white/10 min-h-[32px]">
+                  {partner.logo ? (
+                    <img src={partner.logo} alt={partner.name + ' logo'} className="w-6 h-6 object-contain rounded bg-white/80" />
+                  ) : partner.icon ? (
+                    <span className="text-lg">{typeof partner.icon === 'function' ? <partner.icon size={18} /> : null}</span>
+                  ) : null}
+                  <span className="text-xs text-slate-200 font-semibold truncate">{partner.name}</span>
+                </div>
+              ))}
+            </div>
+          </div>
 
           {/* Key Execution Stat */}
           <motion.div
@@ -268,16 +373,16 @@ export default function Slide9() {
             className="p-5 bg-white/[0.02] border border-white/10 rounded-2xl"
           >
             <div className="flex items-center gap-4">
-              <div className="w-14 h-14 rounded-full bg-gradient-to-br from-[#0055aa] to-[#003366] flex items-center justify-center border-2 border-white/20 shadow-lg">
-                <span className="text-white font-black text-lg">TB</span>
-              </div>
+              <img src="/images/pham_tuan_anh.jpg" alt="Phạm Tuấn Anh" className="w-14 h-14 rounded-full object-cover border-2 border-white/20 shadow-lg" />
+              <img src="/images/tran_ngoc_bach.jpg" alt="Trần Ngọc Bách" className="w-14 h-14 rounded-full object-cover border-2 border-white/20 shadow-lg" />
+              <img src="/images/nguyen_hai_linh.jpg" alt="Nguyễn Hải Linh" className="w-14 h-14 rounded-full object-cover border-2 border-white/20 shadow-lg" />
               <div className="flex-1">
-                <p className="text-base font-black text-white">Trần Ngọc Bách</p>
+                <p className="text-base font-black text-white">Founding Team</p>
                 <p className="text-xs text-[#F79E1B] font-bold uppercase tracking-wider">
-                  Chief Executive Officer
+                  Leadership & Expertise
                 </p>
                 <p className="text-sm text-slate-300 mt-1">
-                  GovTech & HealthTech expert with proven track record scaling technology solutions in Vietnam.
+                  15+ years of experience in finance, technology, and large-scale digital transformation. Founders: Phạm Tuấn Anh (Founder & Chairman), Trần Ngọc Bách (Co-founder & CEO), Nguyễn Hải Linh (Co-founder & CTO).
                 </p>
               </div>
             </div>
