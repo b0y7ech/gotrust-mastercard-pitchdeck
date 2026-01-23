@@ -48,8 +48,8 @@ const pillars = [
     title: "Healthcare Access",
     subtitle: "MediPay Integration",
     desc: "Digital payment rails for essential medical expenses regardless of banking history.",
-    stat: "50+",
-    statLabel: "Hospital Partners",
+    stat: "395,931",
+    statLabel: "MediPay Users",
     color: "#FF5F00",
   },
   {
@@ -57,8 +57,8 @@ const pillars = [
     title: "Education Finance",
     subtitle: "EduPay Platform",
     desc: "Streamlining tuition payments and scholarship disbursements for families nationwide.",
-    stat: "2M+",
-    statLabel: "Student Reach",
+    stat: "63,012",
+    statLabel: "EduPay Users",
     color: "#0055aa",
   },
   {
@@ -66,16 +66,34 @@ const pillars = [
     title: "Citizen Stations",
     subtitle: "Physical Infrastructure",
     desc: "Bringing digital finance to rural and underserved urban areas through trusted touchpoints.",
-    stat: "10K+",
+    stat: "1000+",
     statLabel: "Kiosk Network",
     color: "#F79E1B",
+  },
+  {
+    icon: Wallet,
+    title: "Public Services",
+    subtitle: "Social Welfare & Utilities",
+    desc: "Access to government services, social insurance, bill payments, and financial support for all citizens.",
+    stat: "Nationwide",
+    statLabel: "Coverage",
+    color: "#00b894",
+  },
+  {
+    icon: TrendingUp,
+    title: "Public Transit",
+    subtitle: "Smart Mobility",
+    desc: "Integrated digital payments and identity for metro, bus, and urban mobility systems.",
+    stat: "Multi-city",
+    statLabel: "Deployment",
+    color: "#6c5ce7",
   },
 ];
 
 const growthData = [
-  { year: "2024", users: "2.0M", height: 25 },
-  { year: "2025", users: "5.5M", height: 50 },
-  { year: "2026", users: "12M+", height: 85, highlight: true },
+  { year: "2024", users: "16,188", height: 10 },
+  { year: "2025", users: "480,382", height: 50 },
+  { year: "2026", users: "1,000,000+", height: 85, highlight: true },
 ];
 
 export default function Slide7() {
@@ -125,7 +143,7 @@ export default function Slide7() {
             <motion.div
               key={pillar.title}
               variants={pulseToCenter}
-              className="group relative p-5 bg-white/[0.02] border border-white/5 rounded-2xl hover:bg-white/[0.05] hover:border-white/15 transition-all duration-300 overflow-hidden"
+              className="group relative p-5 bg-white/[0.02] border border-white/5 rounded-2xl hover:bg-white/[0.05] hover:border-white/15 transition-all duration-300 overflow-hidden h-[80%]"
             >
               {/* Pulse effect on hover */}
               <motion.div
@@ -191,6 +209,9 @@ export default function Slide7() {
                   <Droplets size={16} className="text-[#EB001B]" />
                   <HeartPulse size={16} className="text-[#FF5F00]" />
                   <GraduationCap size={16} className="text-[#0055aa]" />
+                  <Landmark size={16} className="text-[#F79E1B]" />
+                  <Wallet size={16} className="text-[#00b894]" />
+                  <TrendingUp size={16} className="text-[#6c5ce7]" />
                 </div>
                 <p className="text-[9px] text-slate-500 text-center mt-2 uppercase tracking-wider">
                   Essential Services Entry
@@ -247,7 +268,7 @@ export default function Slide7() {
           {/* Growth Chart */}
           <motion.div
             variants={fadeIn}
-            className="p-5 bg-white/[0.02] border border-white/10 rounded-2xl"
+            className="p-5 bg-white/[0.02] border border-white/10 rounded-2xl h-full min-h-[220px] flex flex-col justify-center"
           >
             <div className="flex items-center justify-between mb-4">
               <p className="text-xs font-black text-slate-400 uppercase tracking-[0.2em]">

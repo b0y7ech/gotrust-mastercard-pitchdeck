@@ -36,25 +36,25 @@ const techBullets = [
   {
     icon: ShieldCheck,
     title: "Government-Grade eKYC",
-    desc: "Native integration with VNeID ecosystem for 100% identity accuracy and real-time verification.",
+    desc: "Native integration with the National Population Database for 100% identity accuracy and real-time verification.",
     color: "#0055aa",
   },
   {
     icon: ScanFace,
-    title: "Seamless Biometrics",
-    desc: "Multi-modal authentication (Face + Fingerprint) deployed in Metro systems and International Airports.",
+    title: "Multi-modal Biometrics",
+    desc: "Face and palm authentication (in partnership with Qualcomm, Telpo) deployed at Metro, Van Don Airport, and residential buildings in Ho Chi Minh City.",
     color: "#00d4ff",
   },
   {
     icon: Lock,
-    title: "Fraud Prevention",
-    desc: "Real-time data cross-referencing against National Database to eliminate identity theft.",
+    title: "Digital Signing via eID & Biometrics",
+    desc: "Enable digital signatures through biometric and ID-based authentication for secure transactions.",
     color: "#EB001B",
   },
   {
     icon: CheckCircle2,
-    title: "Standard Alignment",
-    desc: "Fully compliant with global PCI-DSS and Vietnam's national security protocols.",
+    title: "National Security & PCI-DSS",
+    desc: "Compliant with Vietnam's national security standards; PCI-DSS certification in progress.",
     color: "#F79E1B",
   },
 ];
@@ -137,7 +137,7 @@ export default function Slide6() {
         </motion.h2>
 
         <motion.p variants={fadeInRight} className="text-xl text-slate-300 font-light max-w-2xl">
-          VNeID Integration & Biometric Trust — Establishing Ironclad Trust through Government-Verified Identity
+          National Digital ID & Biometric Trust — Establishing Ironclad Trust through Government-Verified Identity
         </motion.p>
       </motion.div>
 
@@ -301,12 +301,12 @@ export default function Slide6() {
             <div className="flex items-center gap-4">
               <div className="text-right">
                 <p className="text-xs text-slate-400 uppercase tracking-widest">Compliance</p>
-                <p className="text-base font-black text-[#F79E1B]">PCI-DSS Certified</p>
+                <p className="text-base font-black text-[#F79E1B]">In Progress</p>
               </div>
               <div className="w-px h-10 bg-white/10" />
               <div className="text-right">
                 <p className="text-xs text-slate-400 uppercase tracking-widest">Integration</p>
-                <p className="text-base font-black text-cyan-400">VNeID Native</p>
+                <p className="text-base font-black text-cyan-400">Under Integration</p>
               </div>
             </div>
           </div>

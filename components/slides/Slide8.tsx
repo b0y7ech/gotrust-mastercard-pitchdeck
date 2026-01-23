@@ -52,13 +52,13 @@ const partnershipPillars = [
   {
     icon: CreditCard,
     title: "Co-branded Issuance",
-    desc: "Digital & Physical 'Citizen Cards' integrated with National ID (VNeID) for seamless identity-linked payments.",
+    desc: "Citizen Card issuance and deployment for the Digital Citizen model, enabling identity-linked payments.",
     color: "#0055aa",
   },
   {
     icon: Globe,
     title: "Acceptance Network",
-    desc: "Converting 10,000+ service points (Kiosks, Hospitals, Metro) into MasterCard-enabled acceptance zones.",
+    desc: "Converting 1,000+ service points (Kiosks, Hospitals, Metro) into MasterCard-enabled acceptance zones.",
     color: "#FF5F00",
   },
   {
@@ -129,7 +129,7 @@ export default function Slide8() {
             />
             <div className="absolute inset-0 flex flex-col items-center justify-center p-6">
               <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-[#0055aa] to-[#003366] flex items-center justify-center mb-3 shadow-lg">
-                <span className="text-white font-black text-xl">G</span>
+                <img src="/images/gotrust.png" alt="GoTRUST Logo" className="w-14 h-14 object-contain" />
               </div>
               <span className="text-base font-black text-[#0055aa] uppercase tracking-tight mb-3">
                 GoTRUST
@@ -139,7 +139,7 @@ export default function Slide8() {
                   <Building2 size={12} /> Local Infrastructure
                 </div>
                 <div className="flex items-center gap-2 text-xs text-white/70">
-                  <ShieldCheck size={12} /> VNeID Identity
+                  <ShieldCheck size={12} /> Biometric Identity
                 </div>
                 <div className="flex items-center gap-2 text-xs text-white/70">
                   <Database size={12} /> Gov Alignment
@@ -158,7 +158,7 @@ export default function Slide8() {
               style={{ boxShadow: "0 0 60px rgba(255, 95, 0, 0.2)" }}
             />
             <div className="absolute inset-0 flex flex-col items-center justify-center p-6">
-              <div className="relative w-14 h-10 mb-3">
+              <div className="relative w-14 h-14 mb-3">
                 <div className="absolute left-0 w-10 h-10 rounded-full bg-[#EB001B]" />
                 <div className="absolute right-0 w-10 h-10 rounded-full bg-[#F79E1B] opacity-90" />
               </div>
@@ -196,17 +196,15 @@ export default function Slide8() {
                 ],
               }}
               transition={{ duration: 2, repeat: Infinity }}
-              className="w-36 h-36 rounded-full bg-gradient-to-br from-[#0055aa]/30 via-black to-[#FF5F00]/30 border-2 border-white/20 backdrop-blur-xl flex flex-col items-center justify-center"
+              className="w-56 h-56 rounded-full bg-gradient-to-br from-[#0055aa]/30 via-black to-[#FF5F00]/30 border-2 border-white/20 backdrop-blur-xl flex flex-col items-center justify-center"
             >
               <Zap size={24} className="text-[#F79E1B] mb-2" />
               <span className="text-xs font-black text-white uppercase tracking-widest mb-2">
                 Value Zone
               </span>
-              <div className="flex gap-3 text-xs text-white/80">
+              <div className="flex flex-col items-center gap-1 text-xs text-white/80">
                 <span>Revenue</span>
-                <span>•</span>
                 <span>Scale</span>
-                <span>•</span>
                 <span>Data</span>
               </div>
             </motion.div>
@@ -304,7 +302,7 @@ export default function Slide8() {
           <div className="flex items-center gap-4">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-[#0055aa] flex items-center justify-center">
-                <span className="text-white font-black">G</span>
+                <img src="/images/Logo.png" alt="GoTRUST Logo" className="w-8 h-8 object-contain" />
               </div>
               <span className="text-white/30 text-2xl font-light">×</span>
               <div className="relative w-10 h-6">
